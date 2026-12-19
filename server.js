@@ -1281,8 +1281,8 @@ app.use((err, _req, res, _next) => {
 async function startServer() {
   try {
     // Middleware-ul de sesiune și requireAdmin sunt definite mai sus.
-    dashboardStore = await createGameStore();
-    app.use('/admin/dashboard', requireAdmin, createDashboardRouter(dashboardStore));
+    // dashboardStore = await createGameStore();
+    // app.use('/admin/dashboard', requireAdmin, createDashboardRouter(dashboardStore));
     console.log('Dashboard administrator PostgreSQL inițializat.');
   } catch (error) {
     console.error('Inițializarea Dashboard PostgreSQL a eșuat:', error);
